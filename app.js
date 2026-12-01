@@ -61,6 +61,6 @@ $('finish').onclick=async()=>{
 };
 $('export').onclick=()=>{
  if(!completed.length)return toast('请先点击“完成当前图片”加入完成列表');
- const files=completed.flatMap((item,index)=>item.files.map((file,companyIndex)=>({...file,name:`company_${String(companyIndex+1).padStart(3,'0')}/image_${String(index+1).padStart(3,'0')}.png`})));
+ const files=completed.flatMap((item,index)=>item.files.map((file,companyIndex)=>({...file,name:`company_${String(companyIndex+1).padStart(3,'0')}/${index+1}.png`})));
  try{const url=URL.createObjectURL(zip(files)),link=document.createElement('a');link.href=url;link.download='watermark-images.zip';link.click();setTimeout(()=>URL.revokeObjectURL(url),60000);toast(`已打包 ${completed.length} 张底图，共 ${files.length} 张成品`)}catch(error){toast('打包失败：'+error.message)}
 };
