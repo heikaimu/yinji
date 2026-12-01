@@ -10,3 +10,28 @@
 .position-buttons button:hover{background:#f0edff;color:#6255e7;border-color:#a79cf5}
 
 .header-actions{display:flex;gap:10px}.completed-section{margin-top:22px;padding:18px;background:white;border:1px solid #e2e7ef;border-radius:12px}.completed-section h2{margin-bottom:4px}.completed-section p{margin-top:0;font-size:13px}#completedCount{color:#6255e7}#completedList{display:flex;gap:14px;flex-wrap:wrap}.completed-card{width:160px;border:1px solid #e2e7ef;border-radius:9px;overflow:hidden;padding:8px;display:flex;flex-direction:column;gap:8px}.completed-card img{width:100%;height:105px;object-fit:contain;background:#f4f6fa}.completed-card span{font-size:12px}.completed-card button{padding:4px 8px;font-size:12px}
+
+.canvas-settings{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}.canvas-settings input{width:80px}#canvas{display:block;max-width:none;max-height:none;box-shadow:none}.canvas-container{flex-shrink:0;box-shadow:0 8px 35px #22304820}.canvas-container canvas{max-width:none!important;max-height:none!important}#empty{position:absolute;pointer-events:none}#empty .upload{pointer-events:auto}
+
+.scale-control{margin:18px 0}.scale-control>span{display:block;margin-bottom:8px;color:#647089}.scale-buttons{display:flex;gap:8px}.scale-buttons button{flex:1;padding:8px;font-size:13px}.scale-buttons button:hover{background:#f0edff;color:#6255e7}
+
+/* Keep the editor inside the viewport; large collections scroll within panels. */
+html,body{height:100%;overflow:hidden}
+body{height:100dvh;display:flex;flex-direction:column}
+header{flex:0 0 80px;gap:12px}
+main{flex:1;min-height:0;height:0;overflow:hidden;grid-template-columns:350px minmax(0,1fr) 250px}
+main>aside{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.workspace{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.canvas-settings,.toolbar,footer{flex-shrink:0}
+.stage{height:auto;min-height:0;flex:1;margin-top:14px}
+footer{margin-top:10px;font-size:12px}
+#completedDialog{width:min(850px,90vw);max-height:80dvh;overflow:auto;padding:0}
+.completed-section{margin:0;border:0;padding:24px}
+.completed-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px}
+.completed-heading h2{margin:0}
+#completedList{max-height:58dvh;overflow:auto;overscroll-behavior:contain;padding:2px}
+@media(max-width:1150px){main{grid-template-columns:280px minmax(0,1fr) 210px}main>aside{padding:16px}.workspace{padding:14px}header{padding:0 20px}small{display:none}}
+@media(max-width:850px){main{display:grid;grid-template-columns:210px minmax(0,1fr) 180px}main>aside:last-child{grid-column:auto}main>aside{padding:10px}.workspace{padding:10px}.canvas-settings{gap:6px;margin-bottom:8px}.canvas-settings input{width:65px}.toolbar{gap:6px}header{flex-basis:70px;padding:0 12px}header strong{font-size:20px}.header-actions{gap:6px}.header-actions button{font-size:12px;padding:8px}footer{display:none}}
+@media(max-width:650px){main{grid-template-columns:145px minmax(0,1fr) 145px}.group{padding:7px}.group-actions{gap:5px}.group .group-actions button{font-size:11px;padding:5px}.toolbar label,.canvas-settings label{font-size:12px}.canvas-settings input{width:56px}.position-buttons,.scale-buttons{display:flex;flex-wrap:wrap}.position-buttons button{flex:1 0 40%}h2{font-size:14px}.tip{padding:8px;font-size:11px}.header-actions{flex-wrap:wrap;justify-content:flex-end}header strong{white-space:nowrap}#empty b{font-size:16px}#empty p{font-size:12px}}
+
+.scale-help{font-size:12px;line-height:1.6;margin:0 0 10px;color:#647089}
