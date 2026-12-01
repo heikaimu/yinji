@@ -118,3 +118,7 @@ board.upperCanvasEl.addEventListener('wheel',event=>{
  board.fire('object:modified',{target:object});
  board.requestRenderAll();
 },{passive:false});
+
+$('showCanvasSettings').onclick=()=>$('canvasSettingsDialog').showModal();
+$('closeCanvasSettings').onclick=()=>$('canvasSettingsDialog').close();
+$('applySize').onclick=()=>{applySize();const w=Number($('canvasWidth').value),h=Number($('canvasHeight').value);if(board.width===w&&board.height===h)$('canvasSettingsDialog').close()};

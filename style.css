@@ -35,3 +35,5 @@ footer{margin-top:10px;font-size:12px}
 @media(max-width:650px){main{grid-template-columns:145px minmax(0,1fr) 145px}.group{padding:7px}.group-actions{gap:5px}.group .group-actions button{font-size:11px;padding:5px}.toolbar label,.canvas-settings label{font-size:12px}.canvas-settings input{width:56px}.position-buttons,.scale-buttons{display:flex;flex-wrap:wrap}.position-buttons button{flex:1 0 40%}h2{font-size:14px}.tip{padding:8px;font-size:11px}.header-actions{flex-wrap:wrap;justify-content:flex-end}header strong{white-space:nowrap}#empty b{font-size:16px}#empty p{font-size:12px}}
 
 .scale-help{font-size:12px;line-height:1.6;margin:0 0 10px;color:#647089}
+
+#canvasSettingsDialog{width:min(580px,92vw)}#canvasSettingsDialog .canvas-settings{margin:18px 0 0;gap:12px}
